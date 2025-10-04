@@ -1,0 +1,227 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Order - Ur Kuki N Pastries</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #cde9f9, #e8f6ff);
+            margin: 0;
+        }
+
+        header {
+            background: #9ed1f6;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: white;
+            margin: 0 12px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+            nav a:hover {
+                color: #004c91;
+            }
+
+        section {
+            background: #ffffff;
+            padding: 35px;
+            margin: 40px auto;
+            width: 85%;
+            max-width: 650px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #0066a1;
+            border-bottom: 2px solid #b3e5fc;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        form label {
+            font-weight: bold;
+            color: #004c91;
+            display: block;
+            margin-top: 12px;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"], textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #b3e5fc;
+            border-radius: 6px;
+            font-size: 14px;
+            background: #f1f9ff;
+        }
+
+            input:focus, textarea:focus {
+                outline: none;
+                border-color: #9ed1f6;
+                background: #ffffff;
+                box-shadow: 0 0 5px rgba(158, 209, 246, 0.7);
+            }
+
+        .product-group {
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+            .product-group h3 {
+                color: #0066a1;
+                font-size: 16px;
+                margin-bottom: 10px;
+            }
+
+        .product-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #f1f9ff;
+            padding: 8px 12px;
+            border: 1px solid #b3e5fc;
+            border-radius: 6px;
+            margin-bottom: 8px;
+        }
+
+            .product-item input[type="checkbox"] {
+                transform: scale(1.2);
+                margin-right: 10px;
+            }
+
+            .product-item label {
+                flex: 1;
+                color: #004c91;
+            }
+
+            .product-item input[type="number"] {
+                width: 60px;
+                padding: 6px;
+                border-radius: 6px;
+                border: 1px solid #b3e5fc;
+                background: white;
+            }
+
+        form button {
+            background: #9ed1f6;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: 0.3s;
+            width: 100%;
+        }
+
+            form button:hover {
+                background: #7bc4f7;
+            }
+
+        .note {
+            font-size: 14px;
+            color: #0066a1;
+            margin-top: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Place Your Order</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section>
+        <h2>🛍️ Order Form</h2>
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+            <label for="contact">Email or Phone:</label>
+            <input type="text" id="contact" name="contact" placeholder="Enter your email or phone number" required>
+
+            <label>Select Your Products:</label>
+
+            <div class="product-group">
+                <h3>🍪 Kuki Collection</h3>
+
+                <div class="product-item">
+                    <label><input type="checkbox" name="products" value="Kuki Butter Blondie"> Kuki Butter Blondie</label>
+                    <input type="number" name="qty_blondie" min="0" placeholder="Qty">
+                </div>
+
+                <div class="product-item">
+                    <label><input type="checkbox" name="products" value="Camfire S'mores"> Camfire S'mores</label>
+                    <input type="number" name="qty_smores" min="0" placeholder="Qty">
+                </div>
+
+                <div class="product-item">
+                    <label><input type="checkbox" name="products" value="Chocolate Chip Kuki"> Chocolate Chip Kuki</label>
+                    <input type="number" name="qty_chip" min="0" placeholder="Qty">
+                </div>
+
+                <div class="product-item">
+                    <label><input type="checkbox" name="products" value="White Chocolate Macadamia Kuki"> White Chocolate Macadamia Kuki</label>
+                    <input type="number" name="qty_macadamia" min="0" placeholder="Qty">
+                </div>
+
+                <div class="product-item">
+                    <label><input type="checkbox" name="products" value="Triple Chocolate Kuki"> Triple Chocolate Kuki</label>
+                    <input type="number" name="qty_triple" min="0" placeholder="Qty">
+                </div>
+            </div>
+
+            <div class="product-group">
+                <h3>🥐 Le Kruki Collection</h3>
+
+                <div class="product-item">
+                    <label><input type="checkbox" name="products" value="Butter Croissant"> Butter Croissant</label>
+                    <input type="number" name="qty_butter" min="0" placeholder="Qty">
+                </div>
+
+                <div class="product-item">
+                    <label><input type="checkbox" name="products" value="Ham & Cheese Croissant"> Ham & Cheese Croissant</label>
+                    <input type="number" name="qty_ham" min="0" placeholder="Qty">
+                </div>
+
+                <div class="product-item">
+                    <label><input type="checkbox" name="products" value="Pain Au Chocolat"> Pain Au Chocolat</label>
+                    <input type="number" name="qty_pain" min="0" placeholder="Qty">
+                </div>
+
+                <div class="product-item">
+                    <label><input type="checkbox" name="products" value="Pistachio Pain Au Chocolat"> Pistachio Pain Au Chocolat</label>
+                    <input type="number" name="qty_pistachio" min="0" placeholder="Qty">
+                </div>
+            </div>
+
+            <label for="message">Special Request / Message:</label>
+            <textarea id="message" name="message" rows="4" placeholder="Add a note for us (optional)"></textarea>
+
+            <button type="submit">Submit Order</button>
+
+            <p class="note">💙 Click the products you want and enter quantity beside.</p>
+        </form>
+    </section>
+</body>
+</html>
+
+
+

@@ -1,0 +1,153 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Ur Kuki's N Pastries</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #b3e5fc, #e1f5fe);
+        }
+
+        header {
+            background: #4fc3f7;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: white;
+            margin: 0 12px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+            nav a:hover {
+                color: #01579b;
+            }
+
+        section {
+            background: #ffffff;
+            padding: 30px;
+            margin: 40px auto;
+            width: 85%;
+            max-width: 900px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #0277bd;
+            border-bottom: 2px solid #81d4fa;
+            padding-bottom: 8px;
+            text-align: center;
+        }
+
+        .logout {
+            background: #0288d1;
+            padding: 8px 12px;
+            border-radius: 5px;
+            text-decoration: none;
+            color: white;
+        }
+
+            .logout:hover {
+                background: #01579b;
+            }
+
+        .promo, .products {
+            text-align: center;
+            color: #01579b;
+            line-height: 1.6;
+        }
+
+        .product-category {
+            margin-top: 25px;
+        }
+
+            .product-category h3 {
+                color: #0288d1;
+                border-bottom: 1px dashed #81d4fa;
+                display: inline-block;
+                margin-bottom: 10px;
+            }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            font-size: 16px;
+            color: #01579b;
+        }
+
+            ul li {
+                padding: 10px 0;
+            }
+
+        img.product-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+            margin: 10px;
+            transition: transform 0.3s;
+        }
+
+            img.product-img:hover {
+                transform: scale(1.05);
+            }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Ur Kuki's N Pastries</h1>
+        <nav>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="order.html">Order</a>
+            <a href="login.html" class="logout">Logout</a>
+        </nav>
+    </header>
+
+    <section id="promo">
+        <h2>✨ Current Promos ✨</h2>
+        <div class="promo">
+            <p>🎉 Buy 4 Any Items and Get 1 Classic Kuki Flavor of Your Choice!</p>
+            <p>🔥 Free delivery for a minimum of 2 orders!</p>
+            <p>💝 Birthday Treat: Enjoy 10% OFF on your special day (just show valid ID)!</p>
+        </div>
+    </section>
+
+    <section id="products">
+        <h2>🍪 Our Products 🍰</h2>
+        <div class="products">
+            <div class="product-category">
+                <h3>Kuki Collection</h3>
+                <ul>
+                    <li>🍪 Kuki Butter Blondie<br><img src="210b4a84-b45d-4a2a-9ad0-b5026c160c9b.jpg" class="product-img"></li>
+                    <li>🔥 Camfire S'mores<br><img src="9b7f7bdc-5745-45ed-83c5-80dd511f6976.jpg" class="product-img"></li>
+                    <li>🍫 Chocolate Chip Kuki<br><img src="58e744e9-68fd-477f-9c04-d4d0a4f6f77a.jpg" class="product-img"></li>
+                    <li>🤍 White Chocolate Macadamia Kuki<br><img src="54ea9a0a-ee01-494c-b8a2-30543fcd736e.jpg" class="product-img"></li>
+                    <li>🍩 Triple Chocolate Kuki<br><img src="58e744e9-68fd-477f-9c04-d4d0a4f6f77a.jpg" class="product-img"></li>
+                </ul>
+            </div>
+
+            <div class="product-category">
+                <h3>Pastries</h3>
+                <ul>
+                    <li>🥐 Butter Croissant<br><img src="01718706-6d79-457a-a242-29eea55ba012.jpg" class="product-img"></li>
+                    <li>🥓 Ham & Cheese Croissant<br><img src="3d815432-6747-40a4-a902-a3f96a4745fa.jpg" class="product-img"></li>
+                    <li>🍫 Pain Au Chocolat<br><img src="25980031-9053-4af2-939e-01bec45c7917.jpg" class="product-img"></li>
+                    <li>💚 Pistachio Pain Au Chocolat<br><img src="aa5ff31d-fc07-4794-9bf0-507accac50e3.jpg" class="product-img"></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
+
